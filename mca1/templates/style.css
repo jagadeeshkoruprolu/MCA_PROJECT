@@ -1,0 +1,69 @@
+/* Common styles */
+.ca {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.c1img {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.img {
+    padding: 2%;
+}
+
+.m {
+    margin: auto;
+}
+
+.bt {
+    margin: 3%;
+}
+
+.but {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .ca {
+        padding: 5%;
+    }
+
+    .carousel-item img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .c1 {
+        display: flex;
+        flex-direction: column;
+        padding: 5%;
+    }
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+
+    .ca {
+        padding-top: 5%;
+    }
+
+    .carousel-item img {
+        height: 500px;
+        object-fit: cover;
+    }
+
+    .c1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 5%;
+    }
+}

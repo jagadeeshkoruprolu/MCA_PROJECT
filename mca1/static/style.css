@@ -1,0 +1,175 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.navbar {
+    background-color: #0d6dfd75;
+
+}
+
+nav {
+    background: #b30000;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.section {
+    padding: 50px;
+}
+
+.section img {
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.bottom-buttons {
+    margin: 50px;
+}
+
+.btn {
+    background: #2d690e;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #2d690e;
+}
+
+form {
+    width: 350px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #236601;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgba(39, 37, 37, 0.185);
+}
+
+.ca {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.c1img {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.img {
+    padding: 2%;
+}
+
+.m {
+    margin: auto;
+}
+
+.bt {
+    margin: 3%;
+}
+
+.but {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact {
+    background-color: #0d6dfd75;
+    width: 100%;
+}
+.contactimg {
+    border-radius: 10px;
+}
+
+@media (min-width: 768px) {
+
+    .ca {
+        padding-top: 5%;
+    }
+
+    .carousel-item img {
+        height: 300px;
+        width: 350px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    .c1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 5%;
+    }
+
+    .contact {
+        background-color: #0d6dfd75;
+        width: 100%;
+    }
+    .contactimg{
+        border-radius: 10px;
+    }
+}
+
+table {
+    margin: 30px auto;
+    /* This centers the table */
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+h2,
+h3 {
+    text-align: center;
+}
